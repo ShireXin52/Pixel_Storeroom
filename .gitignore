@@ -1,2 +1,3 @@
-# 忽略临时记录文件 Canvas__record
+# 忽略临时记录文件 Canvas__record、CharacterCanvas__record
 Canvas__record/
+CharacterCanvas__record/
